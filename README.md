@@ -34,25 +34,25 @@ I build web systems for everyday operations, AI assistants that retrieve domain 
 <table class="tool-stack">
   <thead>
     <tr>
-      <th scope="col">Area</th>
+      <th scope="col" align="left">Area</th>
       <th scope="col">Tools used in my projects</th>
     </tr>
   </thead>
   <tbody>
     <tr class="tool-stack--web">
-      <th scope="row"><img src="assets/tool-web.svg" alt="" width="38" height="38"> <strong>Web &amp; APIs</strong></th>
+      <th scope="row" align="left" valign="middle"><img src="assets/tool-area-web.svg" alt="Web &amp; APIs" width="174" height="42"></th>
       <td><code><img src="assets/tech/react.svg" alt="" width="18" height="18" valign="middle"> React</code> <code><img src="assets/tech/vite.svg" alt="" width="18" height="18" valign="middle"> Vite</code> <code><img src="assets/tech/fastapi.svg" alt="" width="18" height="18" valign="middle"> FastAPI</code> <code><img src="assets/tech/express.svg" alt="" width="18" height="18" valign="middle"> Express</code> <code><img src="assets/tech/dotnet.svg" alt="" width="18" height="18" valign="middle"> ASP.NET Core MVC</code></td>
     </tr>
     <tr class="tool-stack--data">
-      <th scope="row"><img src="assets/tool-data.svg" alt="" width="38" height="38"> <strong>AI &amp; data</strong></th>
+      <th scope="row" align="left" valign="middle"><img src="assets/tool-area-data.svg" alt="AI &amp; data" width="174" height="42"></th>
       <td><code><img src="assets/tech/ollama.svg" alt="" width="18" height="18" valign="middle"> Ollama</code> <code><img src="assets/tech/faiss.svg" alt="" width="18" height="18" valign="middle"> FAISS</code> <code><img src="assets/tech/mysql.svg" alt="" width="18" height="18" valign="middle"> MySQL</code> <code><img src="assets/tech/apachesuperset.svg" alt="" width="18" height="18" valign="middle"> Apache Superset</code></td>
     </tr>
     <tr class="tool-stack--automation">
-      <th scope="row"><img src="assets/tool-automation.svg" alt="" width="38" height="38"> <strong>Automation</strong></th>
+      <th scope="row" align="left" valign="middle"><img src="assets/tool-area-automation.svg" alt="Automation" width="174" height="42"></th>
       <td><code><img src="assets/tech/n8n.svg" alt="" width="18" height="18" valign="middle"> n8n</code> <code><img src="assets/tech/telegram.svg" alt="" width="18" height="18" valign="middle"> Telegram</code> <code><img src="assets/tech/modelcontextprotocol.svg" alt="" width="18" height="18" valign="middle"> MCP</code></td>
     </tr>
     <tr class="tool-stack--contracts">
-      <th scope="row"><img src="assets/tool-contracts.svg" alt="" width="38" height="38"> <strong>Smart contracts</strong></th>
+      <th scope="row" align="left" valign="middle"><img src="assets/tool-area-contracts.svg" alt="Smart contracts" width="174" height="42"></th>
       <td><code><img src="assets/tech/solidity.svg" alt="" width="18" height="18" valign="middle"> Solidity</code> <code><img src="assets/tech/ethereum.svg" alt="" width="18" height="18" valign="middle"> Ethereum Sepolia</code></td>
     </tr>
   </tbody>
