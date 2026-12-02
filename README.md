@@ -1,90 +1,101 @@
-<div align="center">
-  <img src="./assets/profile-banner.svg" alt="Kittipos Meksumpun — Backend, AI, and full-stack developer" width="100%" />
+# <img src="assets/type-name.svg" alt="Kittipos Meksumpun (Sun)" width="476">
 
-  <h1>Hi, I’m Kittipos Meksumpun (Sun)</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/bangkok-night.png">
+  <img src="assets/bangkok-night-metro-perspective.svg" alt="Kittipos, @kittipos-sun — pixel art of Bangkok at night with a three-dimensional metro train, drifting clouds, and lit windows" width="100%">
+</picture>
 
-  <p>
-    <strong>Backend Developer · AI Engineer · Full-Stack Builder</strong><br />
-    I turn practical requirements into reliable web systems, intelligent tools, and automation workflows.
-  </p>
+**Backend Developer · AI Engineer · Full-Stack Builder**
 
-  <p>
-    <a href="https://kittipos-portfolio-git.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit portfolio" /></a>
-    <a href="https://github.com/ktp-sun"><img src="https://img.shields.io/badge/GitHub-ktp--sun-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-  </p>
-</div>
+I build web systems for everyday operations, AI assistants that retrieve domain knowledge, and automations that connect tools.
 
----
+<p class="dashboard-links">
+  <a href="https://kittipos-portfolio-git.vercel.app/"><img src="assets/link-portfolio.svg" width="20" height="20" alt=""> Portfolio</a>
+  <a href="https://www.linkedin.com/in/kittipos-meksumpun-24b6283b3/"><img src="assets/link-linkedin.svg" width="20" height="20" alt=""> LinkedIn</a>
+  <a href="https://github.com/kittipos-sun?tab=repositories"><img src="assets/link-repos.svg" width="20" height="20" alt=""> All repositories</a>
+</p>
 
-## What I build
+## <img src="assets/type-projects.svg" alt="Project dashboard" width="310">
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>⚡ Full-Stack Systems</h3>
-      <p>Role-aware products, dashboards, admin panels, APIs, and business workflows that stay clear as they grow.</p>
+    <td width="50%" valign="top" class="project-card project-card--kaset">
+      <img src="assets/project-kaset-game.svg" alt="Pixel art of a farmer planting rice while an AI robot scans the paddy" width="280">
+      <p class="project-category"><code>AI / RAG</code></p>
+      <h3><a href="https://github.com/kittipos-sun/DrKaset-Agricultural-AI-Assistant">DrKaset</a></h3>
+      <p>A Thai agriculture assistant that retrieves relevant knowledge with vector search and uses a local language model to answer questions.</p>
+      <p><code>React</code> <code>FastAPI</code> <code>FAISS</code> <code>Ollama</code></p>
     </td>
-    <td width="33%" valign="top">
-      <h3>✦ AI Engineering</h3>
-      <p>RAG applications, vector search, local LLM tooling, and automation that turns useful data into practical actions.</p>
+    <td width="50%" valign="top" class="project-card project-card--matcha">
+      <img src="assets/project-matcha-game.svg" alt="Pixel art of a barista pouring matcha in a warmly lit cafe" width="280">
+      <p class="project-category"><code>FULL-STACK / COMMERCE</code></p>
+      <h3><a href="https://github.com/kittipos-sun/Coffee-Matcha-Ecommerce-Platform">Coffee Matcha Ecommerce</a></h3>
+      <p>A coffee and matcha storefront with a shopping cart, order management, and an admin dashboard.</p>
+      <p><code>C#</code> <code>ASP.NET Core MVC</code> <code>MySQL</code></p>
     </td>
-    <td width="33%" valign="top">
-      <h3>⌁ Secure Foundations</h3>
-      <p>Backend services with authentication, sensible data boundaries, and a security-minded approach to reliability.</p>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" class="project-card project-card--fire">
+      <img src="assets/project-fire-game.svg" alt="Pixel art of a technician scanning a row of fire extinguishers" width="280">
+      <p class="project-category"><code>SAFETY / INSPECTIONS</code></p>
+      <h3><a href="https://github.com/kittipos-sun/Fire-Extinguisher-Management-System">Fire Extinguisher Management</a></h3>
+      <p>Tracks fire extinguisher inventory and inspections, with reporting, user roles, and activity logs.</p>
+      <p><code>React</code> <code>Express</code></p>
+    </td>
+    <td width="50%" valign="top" class="project-card project-card--procurement">
+      <img src="assets/project-procurement-game.svg" alt="Pixel art of a clerk reviewing purchase orders under a desk lamp" width="280">
+      <p class="project-category"><code>BUSINESS / PROCUREMENT</code></p>
+      <h3><a href="https://github.com/kittipos-sun/Procurement-Order-Management-System">Procurement Order Management</a></h3>
+      <p>Manages purchase requests and orders, with finance workflows, notifications, and role-based access.</p>
+      <p><code>JavaScript</code></p>
     </td>
   </tr>
 </table>
 
-## Tech stack
+<img src="assets/signal-divider.svg" alt="" width="100%">
 
-<div align="center">
+## <img src="assets/type-tools.svg" alt="Systems and tools" width="278">
 
-### Frontend
+<table class="tool-stack">
+  <thead>
+    <tr>
+      <th scope="col">Area</th>
+      <th scope="col">Tools used in my projects</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="tool-stack--web">
+      <th scope="row"><img src="assets/tool-web.svg" alt="" width="38" height="38"> <strong>Web &amp; APIs</strong></th>
+      <td><code><img src="assets/tech/react.svg" alt="" width="18" height="18" valign="middle"> React</code> <code><img src="assets/tech/vite.svg" alt="" width="18" height="18" valign="middle"> Vite</code> <code><img src="assets/tech/fastapi.svg" alt="" width="18" height="18" valign="middle"> FastAPI</code> <code><img src="assets/tech/express.svg" alt="" width="18" height="18" valign="middle"> Express</code> <code><img src="assets/tech/dotnet.svg" alt="" width="18" height="18" valign="middle"> ASP.NET Core MVC</code></td>
+    </tr>
+    <tr class="tool-stack--data">
+      <th scope="row"><img src="assets/tool-data.svg" alt="" width="38" height="38"> <strong>AI &amp; data</strong></th>
+      <td><code><img src="assets/tech/ollama.svg" alt="" width="18" height="18" valign="middle"> Ollama</code> <code><img src="assets/tech/faiss.svg" alt="" width="18" height="18" valign="middle"> FAISS</code> <code><img src="assets/tech/mysql.svg" alt="" width="18" height="18" valign="middle"> MySQL</code> <code><img src="assets/tech/apachesuperset.svg" alt="" width="18" height="18" valign="middle"> Apache Superset</code></td>
+    </tr>
+    <tr class="tool-stack--automation">
+      <th scope="row"><img src="assets/tool-automation.svg" alt="" width="38" height="38"> <strong>Automation</strong></th>
+      <td><code><img src="assets/tech/n8n.svg" alt="" width="18" height="18" valign="middle"> n8n</code> <code><img src="assets/tech/telegram.svg" alt="" width="18" height="18" valign="middle"> Telegram</code> <code><img src="assets/tech/modelcontextprotocol.svg" alt="" width="18" height="18" valign="middle"> MCP</code></td>
+    </tr>
+    <tr class="tool-stack--contracts">
+      <th scope="row"><img src="assets/tool-contracts.svg" alt="" width="38" height="38"> <strong>Smart contracts</strong></th>
+      <td><code><img src="assets/tech/solidity.svg" alt="" width="18" height="18" valign="middle"> Solidity</code> <code><img src="assets/tech/ethereum.svg" alt="" width="18" height="18" valign="middle"> Ethereum Sepolia</code></td>
+    </tr>
+  </tbody>
+</table>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+## <img src="assets/type-activity.svg" alt="GitHub activity" width="278">
 
-### Backend, data &amp; AI
+<p class="activity-badges">
+  <a href="https://github.com/kittipos-sun?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkittipos-sun&amp;query=%24.public_repos&amp;label=public+repos&amp;color=2372a9&amp;style=flat-square" alt="Public repository count from GitHub"></a>
+  <a href="https://github.com/kittipos-sun?tab=followers"><img src="https://img.shields.io/github/followers/kittipos-sun?color=2372a9&amp;style=flat-square" alt="Follower count from GitHub"></a>
+</p>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-Vector_Search-0b7285?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-Local_LLM-111827?style=flat-square)
+<p class="dashboard-links">
+  <a href="https://github.com/kittipos-sun#js-contribution-activity"><img src="assets/link-activity.svg" width="20" height="20" alt=""> View contributions for @kittipos-sun</a>
+  <a href="https://github.com/kittipos-sun?tab=repositories&amp;sort=updated"><img src="assets/link-recent.svg" width="20" height="20" alt=""> See recent repositories</a>
+</p>
 
-</div>
-
-## GitHub snapshot
-
-<div align="center">
-  <img src="./profile-summary-card-output/github/0-profile-details.svg" alt="GitHub profile details" width="100%" />
-  <br />
-  <img src="./profile-summary-card-output/github/1-repos-per-language.svg" alt="Repositories per language" width="49%" />
-  <img src="./profile-summary-card-output/github/3-stats.svg" alt="GitHub stats" width="49%" />
-</div>
-
-## How I work
-
-```text
-understand   clarify the real outcome before choosing the implementation
-prototype    build a small working slice and learn from feedback
-iterate      refine UX, performance, and edge cases instead of stopping at the first draft
-ship         keep the result documented, testable, and easy to maintain
-```
-
-## Contact
-
-<div align="center">
-  <p>Open to conversations about backend systems, AI-enabled products, and cooperative education opportunities.</p>
-  <p>📍 Pathum Thani, Thailand</p>
-  <a href="https://kittipos-portfolio-git.vercel.app">View my portfolio →</a>
+<div class="dashboard-contact">
+  <p>I'm open to conversations about backend engineering, AI products, and cooperative education opportunities.</p>
+  <a href="https://www.linkedin.com/in/kittipos-meksumpun-24b6283b3/"><img src="assets/link-linkedin.svg" width="20" height="20" alt=""> Get in touch on LinkedIn</a>
 </div>
