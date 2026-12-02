@@ -27,7 +27,10 @@ I build web systems for everyday operations, AI assistants that retrieve domain 
   <a href="https://github.com/kittipos-sun/Procurement-Order-Management-System"><img src="assets/project-procurement-card.svg" alt="Procurement Order Management. Manages purchase requests and orders, with finance workflows, notifications, and role-based access. Tools: JavaScript" width="360"></a>
 </p>
 
-<img src="assets/signal-divider.svg" alt="" width="100%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/signal-divider.svg">
+  <img src="assets/profile-particle-strip.gif" alt="" width="100%">
+</picture>
 
 ## <img src="assets/type-tools.svg" alt="Systems and tools" width="278">
 
@@ -57,20 +60,3 @@ I build web systems for everyday operations, AI assistants that retrieve domain 
     </tr>
   </tbody>
 </table>
-
-## <img src="assets/type-activity.svg" alt="GitHub activity" width="278">
-
-<p class="activity-badges">
-  <a href="https://github.com/kittipos-sun?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkittipos-sun&amp;query=%24.public_repos&amp;label=public+repos&amp;color=2372a9&amp;style=flat-square" alt="Public repository count from GitHub"></a>
-  <a href="https://github.com/kittipos-sun?tab=followers"><img src="https://img.shields.io/github/followers/kittipos-sun?color=2372a9&amp;style=flat-square" alt="Follower count from GitHub"></a>
-</p>
-
-<p class="dashboard-links">
-  <a class="dashboard-image-button" href="https://github.com/kittipos-sun#js-contribution-activity"><img src="assets/button-view-contributions-for-kittipos-sun.svg" alt="View contributions for @kittipos-sun" width="293"></a>
-  <a class="dashboard-image-button" href="https://github.com/kittipos-sun?tab=repositories&amp;sort=updated"><img src="assets/button-see-recent-repositories.svg" alt="See recent repositories" width="202"></a>
-</p>
-
-<div class="dashboard-contact">
-  <p>I'm open to conversations about backend engineering, AI products, and cooperative education opportunities.</p>
-  <a class="dashboard-image-button" href="https://www.linkedin.com/in/kittipos-meksumpun-24b6283b3/"><img src="assets/button-get-in-touch-on-linkedin.svg" alt="Get in touch on LinkedIn" width="209"></a>
-</div>
