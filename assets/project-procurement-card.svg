@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img">
+<title>Procurement Order Management</title>
+<desc>Manages purchase requests and orders, with finance workflows, notifications, and role-based access.</desc>
+<path d="M7 1h346v6h6v322h-6v6H7v-6H1V7h6z" fill="#2f2747" stroke="#ceb4ff" stroke-opacity=".55"/>
+<path d="M8 1h72v3H8z" fill="#ceb4ff"/>
+<g font-family="Consolas,monospace">
+<text x="20" y="24" fill="#ceb4ff" font-size="11" letter-spacing="1">BUSINESS / PROCUREMENT</text>
+<text x="20" y="49" fill="#f4f8ff" font-size="18" font-weight="bold">Procurement Order Management</text>
+</g>
+<svg x="12" y="62" width="336" height="171" viewBox="0 0 360 218" preserveAspectRatio="xMidYMid slice" overflow="hidden" shape-rendering="crispEdges"><style>@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<style>
+.sheet{animation:paper-route 6s ease-in-out infinite}.stamp{animation:stamp-down 6s steps(1,end) infinite}
+.mark{animation:mark 6s steps(1,end) infinite}
+@keyframes paper-route{0%,12%{transform:translateX(0)}36%,71%{transform:translateX(89px)}87%,100%{transform:translateX(177px)}}
+@keyframes stamp-down{0%,100%{transform:translateY(0)}50%,57%{transform:translateY(15px)}65%{transform:translateY(0)}}
+@keyframes mark{0%,55%{opacity:0}56%,100%{opacity:1}}
+</style>
+<rect width="360" height="218" fill="#44374e"/>
+<path d="M29 21h106v84H29z" fill="#82709d"/><path d="M34 55h96v45H34z" fill="#a77b9c"/>
+<path d="M37 99V78h12v-9h12v13h15v-19h15v11h16v9h12v16z" fill="#6f618d"/>
+<path d="M79 21h7v84h-7zm-50 37h106v6H29z" fill="#bd948f"/>
+<path d="M266 18h72v103h-72z" fill="#5e4b65"/>
+<path d="M274 25h56v26h-56zm0 35h56v26h-56zm0 35h56v19h-56z" fill="#7c6180"/>
+<path d="M292 34h18v4h-18zm0 35h18v4h-18zm0 35h18v4h-18z" fill="#d09d99"/>
+<path d="M166 72h26v7h7v21h-7v7h-26v-8h-7V79h7z" fill="#e3b493"/>
+<path d="M160 81V73h7v-7h27v6h6v11h-8v-7h-20v10h-12z" fill="#332836"/>
+<path d="M166 90h12v8h-12zm16 0h12v8h-12zm-4 2h4v3h-4z" fill="#655164"/>
+<path d="M156 110h43v7h12v34h-67v-34h12z" fill="#a181a7"/>
+<path d="M155 123h17v11h-23zm44-1h17v11h-17z" fill="#e3b493"/>
+<path d="M0 142h360v26H0z" fill="#b0836f"/><path d="M0 168h360v50H0z" fill="#725167"/>
+<path d="M0 168h360v4H0zM19 195h322v4H19z" fill="#895e70"/>
+<path d="M49 146h57v24H49zm177 0h57v24h-57z" fill="#674d67"/>
+<path d="M50 148h54v3H50zm177 0h55v3h-55z" fill="#dcaa90"/>
+<g class="sheet">
+ <path d="M69 134h29v28H69z" fill="#f6dcbd"/>
+ <path d="M74 139h18v3H74zm0 6h13v2H74zm0 5h18v2H74z" fill="#b18e98"/>
+ <path class="mark" d="M86 152h3v3h3v-3h3v-3h3v3h-3v3h-3v3h-3v-3h-3z" fill="#609d70"/>
+</g>
+<g class="stamp"><path d="M166 113h14v6h-4v6h8v6h-22v-6h7v-6h-3z" fill="#dfa580"/><path d="M162 127h22v4h-22z" fill="#8c5267"/></g>
+<path d="M294 126h29v8h-29zm10-35h6v35h-6zm-13 0h32v-5h-4v-8h-23v8h-5z" fill="#c5a069"/>
+<path d="M293 92h28v4h-28z" fill="#ffe09d"/>
+</svg>
+<text y="255" x="20" fill="#d6e3ef" font-family="Arial,sans-serif" font-size="13"><tspan x="20" dy="0">Manages purchase requests and orders, with</tspan><tspan x="20" dy="17">finance workflows, notifications, and role-</tspan><tspan x="20" dy="17">based access.</tspan></text>
+<path d="M20 308h320v1H20z" fill="#ceb4ff" opacity=".32"/>
+<text x="20" y="324" font-family="Consolas,monospace" font-size="10" fill="#ceb4ff">JavaScript</text>
+</svg>

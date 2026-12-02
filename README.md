@@ -10,47 +10,22 @@
 I build web systems for everyday operations, AI assistants that retrieve domain knowledge, and automations that connect tools.
 
 <p class="dashboard-links">
-  <a href="https://kittipos-portfolio-git.vercel.app/"><img src="assets/link-portfolio.svg" width="20" height="20" alt=""> Portfolio</a>
-  <a href="https://www.linkedin.com/in/kittipos-meksumpun-24b6283b3/"><img src="assets/link-linkedin.svg" width="20" height="20" alt=""> LinkedIn</a>
-  <a href="https://github.com/kittipos-sun?tab=repositories"><img src="assets/link-repos.svg" width="20" height="20" alt=""> All repositories</a>
+  <a class="dashboard-image-button" href="https://kittipos-portfolio-git.vercel.app/"><img src="assets/button-portfolio.svg" alt="Portfolio" width="104"></a>
+  <a class="dashboard-image-button" href="https://www.linkedin.com/in/kittipos-meksumpun-24b6283b3/"><img src="assets/button-linkedin.svg" alt="LinkedIn" width="97"></a>
+  <a class="dashboard-image-button" href="https://github.com/kittipos-sun?tab=repositories"><img src="assets/button-all-repositories.svg" alt="All repositories" width="153"></a>
 </p>
 
 ## <img src="assets/type-projects.svg" alt="Project dashboard" width="310">
 
-<table>
-  <tr>
-    <td width="50%" valign="top" class="project-card project-card--kaset">
-      <img src="assets/project-kaset-game.svg" alt="Pixel art of a farmer planting rice while an AI robot scans the paddy" width="280">
-      <p class="project-category"><code>AI / RAG</code></p>
-      <h3><a href="https://github.com/kittipos-sun/DrKaset-Agricultural-AI-Assistant">DrKaset</a></h3>
-      <p>A Thai agriculture assistant that retrieves relevant knowledge with vector search and uses a local language model to answer questions.</p>
-      <p><code>React</code> <code>FastAPI</code> <code>FAISS</code> <code>Ollama</code></p>
-    </td>
-    <td width="50%" valign="top" class="project-card project-card--matcha">
-      <img src="assets/project-matcha-game.svg" alt="Pixel art of a barista pouring matcha in a warmly lit cafe" width="280">
-      <p class="project-category"><code>FULL-STACK / COMMERCE</code></p>
-      <h3><a href="https://github.com/kittipos-sun/Coffee-Matcha-Ecommerce-Platform">Coffee Matcha Ecommerce</a></h3>
-      <p>A coffee and matcha storefront with a shopping cart, order management, and an admin dashboard.</p>
-      <p><code>C#</code> <code>ASP.NET Core MVC</code> <code>MySQL</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" class="project-card project-card--fire">
-      <img src="assets/project-fire-game.svg" alt="Pixel art of a technician scanning a row of fire extinguishers" width="280">
-      <p class="project-category"><code>SAFETY / INSPECTIONS</code></p>
-      <h3><a href="https://github.com/kittipos-sun/Fire-Extinguisher-Management-System">Fire Extinguisher Management</a></h3>
-      <p>Tracks fire extinguisher inventory and inspections, with reporting, user roles, and activity logs.</p>
-      <p><code>React</code> <code>Express</code></p>
-    </td>
-    <td width="50%" valign="top" class="project-card project-card--procurement">
-      <img src="assets/project-procurement-game.svg" alt="Pixel art of a clerk reviewing purchase orders under a desk lamp" width="280">
-      <p class="project-category"><code>BUSINESS / PROCUREMENT</code></p>
-      <h3><a href="https://github.com/kittipos-sun/Procurement-Order-Management-System">Procurement Order Management</a></h3>
-      <p>Manages purchase requests and orders, with finance workflows, notifications, and role-based access.</p>
-      <p><code>JavaScript</code></p>
-    </td>
-  </tr>
-</table>
+<p class="project-gallery" align="center">
+  <a href="https://github.com/kittipos-sun/DrKaset-Agricultural-AI-Assistant"><img src="assets/project-kaset-card.svg" alt="DrKaset. A Thai agriculture assistant that retrieves relevant knowledge with vector search and uses a local language model to answer questions. Tools: React, FastAPI, FAISS, Ollama" width="360"></a>
+  <a href="https://github.com/kittipos-sun/Coffee-Matcha-Ecommerce-Platform"><img src="assets/project-matcha-card.svg" alt="Coffee Matcha Ecommerce. A coffee and matcha storefront with a shopping cart, order management, and an admin dashboard. Tools: C#, ASP.NET Core MVC, MySQL" width="360"></a>
+</p>
+
+<p class="project-gallery" align="center">
+  <a href="https://github.com/kittipos-sun/Fire-Extinguisher-Management-System"><img src="assets/project-fire-card.svg" alt="Fire Extinguisher Management. Tracks fire extinguisher inventory and inspections, with reporting, user roles, and activity logs. Tools: React, Express" width="360"></a>
+  <a href="https://github.com/kittipos-sun/Procurement-Order-Management-System"><img src="assets/project-procurement-card.svg" alt="Procurement Order Management. Manages purchase requests and orders, with finance workflows, notifications, and role-based access. Tools: JavaScript" width="360"></a>
+</p>
 
 <img src="assets/signal-divider.svg" alt="" width="100%">
 
@@ -91,11 +66,11 @@ I build web systems for everyday operations, AI assistants that retrieve domain 
 </p>
 
 <p class="dashboard-links">
-  <a href="https://github.com/kittipos-sun#js-contribution-activity"><img src="assets/link-activity.svg" width="20" height="20" alt=""> View contributions for @kittipos-sun</a>
-  <a href="https://github.com/kittipos-sun?tab=repositories&amp;sort=updated"><img src="assets/link-recent.svg" width="20" height="20" alt=""> See recent repositories</a>
+  <a class="dashboard-image-button" href="https://github.com/kittipos-sun#js-contribution-activity"><img src="assets/button-view-contributions-for-kittipos-sun.svg" alt="View contributions for @kittipos-sun" width="293"></a>
+  <a class="dashboard-image-button" href="https://github.com/kittipos-sun?tab=repositories&amp;sort=updated"><img src="assets/button-see-recent-repositories.svg" alt="See recent repositories" width="202"></a>
 </p>
 
 <div class="dashboard-contact">
   <p>I'm open to conversations about backend engineering, AI products, and cooperative education opportunities.</p>
-  <a href="https://www.linkedin.com/in/kittipos-meksumpun-24b6283b3/"><img src="assets/link-linkedin.svg" width="20" height="20" alt=""> Get in touch on LinkedIn</a>
+  <a class="dashboard-image-button" href="https://www.linkedin.com/in/kittipos-meksumpun-24b6283b3/"><img src="assets/button-get-in-touch-on-linkedin.svg" alt="Get in touch on LinkedIn" width="209"></a>
 </div>

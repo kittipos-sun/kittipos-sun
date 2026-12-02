@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img">
+<title>DrKaset</title>
+<desc>A Thai agriculture assistant that retrieves relevant knowledge with vector search and uses a local language model to answer questions.</desc>
+<path d="M7 1h346v6h6v322h-6v6H7v-6H1V7h6z" fill="#142d2a" stroke="#83e6ae" stroke-opacity=".55"/>
+<path d="M8 1h72v3H8z" fill="#83e6ae"/>
+<g font-family="Consolas,monospace">
+<text x="20" y="24" fill="#83e6ae" font-size="11" letter-spacing="1">AI / RAG</text>
+<text x="20" y="49" fill="#f4f8ff" font-size="18" font-weight="bold">DrKaset</text>
+</g>
+<svg x="12" y="62" width="336" height="171" viewBox="0 0 360 218" preserveAspectRatio="xMidYMid slice" overflow="hidden" shape-rendering="crispEdges"><style>@media(prefers-reduced-motion:reduce){*{animation:none!important}.kneel,.step-b{opacity:0}}</style>
+<style>
+.farmer {animation:walk 7s linear infinite} .step-a,.step-b{animation:steps-a 7s steps(1,end) infinite}
+.step-b{animation-name:steps-b}.kneel{animation:kneel 7s steps(1,end) infinite}
+.seed{animation:grow 7s steps(1,end) infinite}.robot{animation:robot 7s ease-in-out infinite}
+.beam{animation:beam 7s steps(1,end) infinite}
+@keyframes walk{0%{transform:translateX(-26px)}32%,68%{transform:translateX(81px)}100%{transform:translateX(330px)}}
+@keyframes steps-a{0%,8%,16%,24%,32%,72%,80%,88%,96%{opacity:1}4%,12%,20%,28%,38%,76%,84%,92%,100%{opacity:0}}
+@keyframes steps-b{0%,8%,16%,24%,32%,72%,80%,88%,96%{opacity:0}4%,12%,20%,28%,76%,84%,92%,100%{opacity:1}}
+@keyframes kneel{0%,36%,68%,100%{opacity:0}39%,61%{opacity:1}}
+@keyframes grow{0%,53%{opacity:0}54%,100%{opacity:1}}
+@keyframes robot{0%,100%{transform:translate(86px,-8px)}34%,58%{transform:translate(0,4px)}76%{transform:translate(10px,-3px)}}
+@keyframes beam{0%,44%,70%,100%{opacity:0}45%,57%{opacity:.42}}
+</style>
+<rect width="360" height="218" fill="#7db4a7"/>
+<rect y="74" width="360" height="144" fill="#548756"/>
+<path d="M0 76V63h20V51h23V37h17v-9h18v9h23v12h22v10h20V43h20V32h24v-9h25v11h26v14h21v15h34V50h20v-8h21v8h26v26z" fill="#537481"/>
+<path d="M0 91h49V77h53v9h70V68h50v16h54V73h52v12h32v24H0z" fill="#3b6e57"/>
+<path d="M0 113h360v14H0zm0 30h360v15H0zm0 38h360v22H0z" fill="#81a873"/>
+<path d="M0 128h360v13H0zm0 31h360v21H0zm0 44h360v15H0z" fill="#587f80"/>
+<path d="M0 142h360v3H0zm0 40h360v3H0z" fill="#b6bf7b"/>
+<path d="M0 155h360v4H0zm0 39h360v4H0z" fill="#355e52"/>
+<g fill="#d7e5aa"><path d="M22 17h39v5H22zm17-6h30v5H39zm179 14h53v5h-53zm22-6h26v5h-26z"/></g>
+<use href="#rice" x="24" y="138"/><use href="#rice" x="48" y="138"/><use href="#rice" x="72" y="138"/><use href="#rice" x="96" y="138"/><use href="#rice" x="120" y="138"/><use href="#rice" x="144" y="138"/><use href="#rice" x="168" y="138"/><use href="#rice" x="192" y="138"/><use href="#rice" x="216" y="138"/><use href="#rice" x="240" y="138"/><use href="#rice" x="264" y="138"/><use href="#rice" x="288" y="138"/><use href="#rice" x="312" y="138"/><use href="#rice" x="336" y="138"/><use href="#rice" x="12" y="176"/><use href="#rice" x="36" y="176"/><use href="#rice" x="60" y="176"/><use href="#rice" x="84" y="176"/><use href="#rice" x="108" y="176"/><use href="#rice" x="204" y="176"/><use href="#rice" x="228" y="176"/><use href="#rice" x="252" y="176"/><use href="#rice" x="276" y="176"/><use href="#rice" x="300" y="176"/><use href="#rice" x="324" y="176"/><use href="#rice" x="348" y="176"/><use href="#rice" x="19" y="215"/><use href="#rice" x="43" y="215"/><use href="#rice" x="67" y="215"/><use href="#rice" x="91" y="215"/><use href="#rice" x="115" y="215"/><use href="#rice" x="139" y="215"/><use href="#rice" x="163" y="215"/><use href="#rice" x="187" y="215"/><use href="#rice" x="211" y="215"/><use href="#rice" x="235" y="215"/><use href="#rice" x="259" y="215"/><use href="#rice" x="283" y="215"/><use href="#rice" x="307" y="215"/><use href="#rice" x="331" y="215"/><use href="#rice" x="355" y="215"/>
+
+<style>.ripple{animation:ripple 3s steps(4,end) infinite}@keyframes ripple{0%,100%{opacity:.15;transform:translateX(-2px)}50%{opacity:.85;transform:translateX(4px)}}</style>
+<path d="M267 75h38v5h-38zm5-5h28v-5h-7v-7h-8v7h-13z" fill="#674e49"/>
+<path d="M275 79h23v24h-23z" fill="#ba9669"/><path d="M281 88h7v15h-7z" fill="#665147"/>
+<path d="M20 84h4v19h-4zm-9 2h6v9h-6zm16-7h9v12h-9z" fill="#2f604c"/>
+<g class="ripple" fill="#badbd1"><path d="M10 168h24v2H10zm65 3h16v2H75zm51 3h23v2h-23zm46-3h20v2h-20zm42 3h32v2h-32zm62-8h31v2h-31zm49 7h20v2h-20z"/></g>
+<path d="M0 204h360v3H0z" fill="#b8c78a" opacity=".5"/>
+<g transform="translate(60 141)">
+ <g class="farmer">
+  <g class="step-a"><use href="#body"/><path d="M6 4h5v8H4v-4h2zm8 0h5v5h4v4h-9z" fill="#473c4b"/></g>
+  <g class="step-b"><use href="#body"/><path d="M5 4h6v9H1v-4h4zm9 0h5v8h-5z" fill="#473c4b"/></g>
+  <g class="kneel"><path d="M4 1h13v5h-4v7H5V8H1V5h3z" fill="#524050"/><path d="M8-9h15v6h-4v8H5V-3h3z" fill="#416b95"/><path d="M17-9h9v8h-9zm4 7h5v7h7v4h-10V5h-2z" fill="#da9d70"/><path d="M13-10h18v-4H15zm7-8h8v4h-8z" fill="#ebc47f"/></g>
+ </g>
+</g>
+<g class="seed" transform="translate(171 160)"><use href="#rice"/></g>
+<g transform="translate(191 99)">
+ <g class="robot"><path class="beam" d="M1 10h10l14 33h-42z" fill="#94ffff"/><path d="M-8-9h27v5h4v16h-4v5H-8v-5h-4V-4h4z" fill="#c0ddce"/><path d="M-6-3h21v13H-6z" fill="#305066"/><path d="M-2 0h4v6h-4zm10 0h4v6H8z" fill="#8ef4eb"/></g>
+</g>
+<defs>
+<g id="rice"><path d="M0-2h3v-12H0zm0-3h-4v-5h2v3h2zm3-3h3v-5h3v3H6v4H3z" fill="#a7d582"/></g>
+<g id="body"><path d="M5-14h13v7h4v12H3V-7h2z" fill="#416b95"/><path d="M8-24h12v12H8zm11 13h5v12h-5z" fill="#da9d70"/><path d="M4-25h22v4H4zm5-5h12v5H9z" fill="#ebc47f"/></g>
+</defs>
+</svg>
+<text y="255" x="20" fill="#d6e3ef" font-family="Arial,sans-serif" font-size="13"><tspan x="20" dy="0">A Thai agriculture assistant that retrieves</tspan><tspan x="20" dy="17">relevant knowledge with vector search and uses</tspan><tspan x="20" dy="17">a local language model to answer questions.</tspan></text>
+<path d="M20 308h320v1H20z" fill="#83e6ae" opacity=".32"/>
+<text x="20" y="324" font-family="Consolas,monospace" font-size="10" fill="#83e6ae">React  ·  FastAPI  ·  FAISS  ·  Ollama</text>
+</svg>
